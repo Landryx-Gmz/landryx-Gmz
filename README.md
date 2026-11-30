@@ -14,11 +14,11 @@
 
 ## Sobre mí
 
-Automatizo procesos y construyo webs, también en 3D, para pequeños negocios y profesionales. Me gusta entender qué necesita un negocio antes de pensar en la tecnología.
+Desarrollador full stack con TypeScript. Construyo aplicaciones web de principio a fin: interfaces rápidas y accesibles con Astro y React, APIs tipadas con Hono y Zod, y bases de datos PostgreSQL gestionadas con Drizzle.
 
-Trabajo con TypeScript de la web a la API y conecto herramientas con n8n para que los procesos funcionen solos.
+Automatizo procesos con n8n e integro servicios mediante APIs y webhooks, para que los datos fluyan entre herramientas sin trabajo manual.
 
-Mis proyectos están en mi [portfolio](https://andygomezdev.vercel.app).
+Trabajo con Git y pull requests, pruebas automatizadas con Vitest y Playwright, integración continua con GitHub Actions y despliegue en la nube.
 
 <p align="center">
   <picture>
