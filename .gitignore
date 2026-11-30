@@ -4,4 +4,4 @@
 # Solo subir estos archivos
 !.gitignore
 !README.md
-!AndyBanner.png
+!banner.svg
