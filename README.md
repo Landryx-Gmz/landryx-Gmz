@@ -16,7 +16,7 @@
 
 Automatizo procesos y construyo webs, también en 3D, para pequeños negocios y profesionales. Me gusta entender qué necesita un negocio antes de pensar en la tecnología.
 
-Trabajo con TypeScript de la web a la API y conecto herramientas con n8n para que los procesos funcionen solos. Ahora mismo estoy construyendo el panel de gestión de clientes de **JadixTech**, sobre su propia API.
+Trabajo con TypeScript de la web a la API y conecto herramientas con n8n para que los procesos funcionen solos.
 
 Mis proyectos están en mi [portfolio](https://andygomezdev.vercel.app).
 
