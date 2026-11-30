@@ -14,9 +14,9 @@
 
 ## Sobre mí
 
-Desarrollador full stack con TypeScript, especializado en automatización e integraciones con IA. Construyo aplicaciones web de principio a fin: interfaces rápidas y accesibles con Astro y React, APIs tipadas con Hono y Zod, y bases de datos PostgreSQL gestionadas con Drizzle.
+Desarrollador full stack con TypeScript, especializado en automatización e integraciones. Construyo aplicaciones web de principio a fin: interfaces rápidas y accesibles con Astro y React, APIs tipadas con Hono y Zod, y bases de datos PostgreSQL gestionadas con Drizzle.
 
-Automatizo procesos con n8n e integro servicios y modelos de IA mediante APIs y webhooks, para que los datos fluyan entre herramientas sin trabajo manual.
+Automatizo procesos con n8n e integro servicios mediante APIs y webhooks, para que los datos fluyan entre herramientas sin trabajo manual.
 
 Cuido la calidad con pruebas automatizadas (Vitest y Playwright) e integración continua con GitHub Actions antes de cada despliegue.
 
