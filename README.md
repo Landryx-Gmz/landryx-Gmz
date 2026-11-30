@@ -5,36 +5,48 @@
 <h3 align="center">Desarrollador web | TypeScript, Astro y Cloudflare | Automatización con n8n</h3>
 
 <p align="center">
-  <a href="https://andygomezdev.vercel.app">Portfolio</a> |
-  <a href="https://www.linkedin.com/in/andr%C3%A9s-p-g%C3%B3mez/">LinkedIn</a> |
-  <a href="https://jadixtech.com/">JadixTech</a> |
-  <a href="mailto:andygomez.dev@gmail.com">Correo</a>
+  <a href="https://andygomezdev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/andr%C3%A9s-p-g%C3%B3mez/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:andygomez.dev@gmail.com"><img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
 ## Sobre mí
 
-Automatizo procesos y construyo webs, también en 3D, para pequeños negocios y profesionales. Me gusta entender qué necesita un negocio antes de pensar en la tecnología.
+Desarrollador full stack con TypeScript, especializado en automatización e integraciones. Construyo aplicaciones web de principio a fin: interfaces rápidas y accesibles con Astro y React, APIs tipadas con Hono y Zod, y bases de datos PostgreSQL gestionadas con Drizzle.
 
-Trabajo con TypeScript de la web a la API y conecto herramientas con n8n para que los procesos funcionen solos. Ahora mismo estoy construyendo el panel de gestión de clientes de **JadixTech**, sobre su propia API.
+Automatizo procesos con n8n e integro servicios mediante APIs y webhooks, para que los datos fluyan entre herramientas sin trabajo manual.
 
-Mis proyectos están en mi [portfolio](https://andygomezdev.vercel.app).
-
-<h2 align="center">🛠️ Stack</h2>
-
-<h3 align="center">💻 Desarrollo web</h3>
+Cuido la calidad con pruebas automatizadas (Vitest y Playwright) e integración continua con GitHub Actions antes de cada despliegue.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,astro,react,tailwind,threejs,nodejs,postgres&theme=dark&perline=10" alt="TypeScript, JavaScript, HTML, CSS, Astro, React, Tailwind CSS, Three.js, Node.js, PostgreSQL">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="titulo-stack-dark.svg">
+    <img src="titulo-stack-light.svg" alt="Stack" width="480">
+  </picture>
+</p>
+
+<h3 align="center">🎨 Frontend</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,astro,react,tailwind,threejs&theme=dark" alt="TypeScript, JavaScript, HTML, CSS, Astro, React, Tailwind CSS, Three.js">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod">
+  <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form">
+</p>
+
+<h3 align="center">🗄️ Backend y datos</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,postgres&theme=dark" alt="Node.js, PostgreSQL">
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono">
   <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" alt="Drizzle">
-  <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod">
-  <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form">
-  <img src="https://img.shields.io/badge/React_Three_Fiber-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="React Three Fiber">
 </p>
 
 <h3 align="center">⚙️ Automatización</h3>
@@ -50,17 +62,20 @@ Mis proyectos están en mi [portfolio](https://andygomezdev.vercel.app).
 <h3 align="center">☁️ Cloud y DevOps</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cloudflare,workers,docker,githubactions,git,github,pnpm,vitest&theme=dark" alt="Cloudflare, Cloudflare Workers, Docker, GitHub Actions, Git, GitHub, pnpm, Vitest">
+  <img src="https://skillicons.dev/icons?i=cloudflare,docker,git,github,vitest&theme=dark" alt="Cloudflare, Docker, Git, GitHub, Vitest">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" alt="Neon">
-  <img src="https://img.shields.io/badge/Turnstile-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Turnstile">
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright">
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
 </p>
 
-<h2 align="center">🚀 Qué hago</h2>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="titulo-que-hago-dark.svg">
+    <img src="titulo-que-hago-light.svg" alt="Qué hago" width="480">
+  </picture>
+</p>
 
 <div align="center">
 
