@@ -20,7 +20,12 @@ Trabajo con TypeScript de la web a la API y conecto herramientas con n8n para qu
 
 Mis proyectos están en mi [portfolio](https://andygomezdev.vercel.app).
 
-<h2 align="center">🛠️ Stack</h2>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="titulo-stack-dark.svg">
+    <img src="titulo-stack-light.svg" alt="Stack" width="100%">
+  </picture>
+</p>
 
 <h3 align="center">🎨 Frontend</h3>
 
@@ -65,7 +70,12 @@ Mis proyectos están en mi [portfolio](https://andygomezdev.vercel.app).
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
 </p>
 
-<h2 align="center">🚀 Qué hago</h2>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="titulo-que-hago-dark.svg">
+    <img src="titulo-que-hago-light.svg" alt="Qué hago" width="100%">
+  </picture>
+</p>
 
 <div align="center">
 

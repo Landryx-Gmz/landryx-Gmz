@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-label="Qué hago">
+<title>Qué hago</title>
+<defs>
+  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#22D3EE"/>
+  </linearGradient>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#3B82F6" stop-opacity=".45"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="104" width="900" height="1" fill="url(#fade)"/>
+<text x="450.0" y="30" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#22D3EE">// servicios</text>
+<text x="450.0" y="76" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.5" fill="#F8FAFC">Qué hago</text>
+<rect x="410.0" y="90" width="80" height="3" rx="1.5" fill="url(#brand)"/>
+</svg>
