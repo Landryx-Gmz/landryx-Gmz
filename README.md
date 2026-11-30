@@ -22,17 +22,26 @@ Mis proyectos están en mi [portfolio](https://andygomezdev.vercel.app).
 
 <h2 align="center">🛠️ Stack</h2>
 
-<h3 align="center">💻 Desarrollo web</h3>
+<h3 align="center">🎨 Frontend</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,astro,react,tailwind,threejs,nodejs,postgres&theme=dark&perline=10" alt="TypeScript, JavaScript, HTML, CSS, Astro, React, Tailwind CSS, Three.js, Node.js, PostgreSQL">
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,astro,react,tailwind,threejs&theme=dark" alt="TypeScript, JavaScript, HTML, CSS, Astro, React, Tailwind CSS, Three.js">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod">
+  <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form">
+</p>
+
+<h3 align="center">🗄️ Backend y datos</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,postgres&theme=dark" alt="Node.js, PostgreSQL">
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono">
   <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" alt="Drizzle">
-  <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod">
-  <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form">
 </p>
 
 <h3 align="center">⚙️ Automatización</h3>
