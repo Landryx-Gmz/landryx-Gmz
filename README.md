@@ -5,10 +5,9 @@
 <h3 align="center">Desarrollador web | TypeScript, Astro y Cloudflare | Automatización con n8n</h3>
 
 <p align="center">
-  <a href="https://andygomezdev.vercel.app">Portfolio</a> |
-  <a href="https://www.linkedin.com/in/andr%C3%A9s-p-g%C3%B3mez/">LinkedIn</a> |
-  <a href="https://jadixtech.com/">JadixTech</a> |
-  <a href="mailto:andygomez.dev@gmail.com">Correo</a>
+  <a href="https://andygomezdev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/andr%C3%A9s-p-g%C3%B3mez/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:andygomez.dev@gmail.com"><img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
