@@ -18,7 +18,7 @@ Desarrollador full stack con TypeScript. Construyo aplicaciones web de principio
 
 Automatizo procesos con n8n e integro servicios mediante APIs y webhooks, para que los datos fluyan entre herramientas sin trabajo manual.
 
-Trabajo con Git y pull requests, pruebas automatizadas con Vitest y Playwright, integración continua con GitHub Actions y despliegue en la nube.
+Cuido la calidad con pruebas automatizadas (Vitest y Playwright) e integración continua con GitHub Actions antes de cada despliegue.
 
 <p align="center">
   <picture>
