@@ -1,163 +1,74 @@
-<!-- Banner -->
 <p align="center">
-  <img src="AndyBanner.png" alt="Andy - Software Developer | AI-Driven Development" width="100%">
+  <img src="banner.svg" alt="Andrés Gómez · Automatización e integraciones con n8n y TypeScript" width="100%">
 </p>
 
-<!-- Typing SVG animado -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Software+Developer+%C2%B7+AI-Driven+Development;Clean+Architecture+%7C+Security+by+Design;Building+real+products+with+AI+integrated&font=Fira+Code&size=22&color=00D4FF&background=0D111700&center=true&vCenter=true&width=700&height=50&duration=4000&pause=1000" />
-</p>
-
----
+<h3 align="center">Desarrollador web | TypeScript, Astro y Cloudflare | Automatización con n8n</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%3E-SOBRE_MÍ-7B2FBE?style=for-the-badge&labelColor=0D1117" />
-</p>
-
-Soy desarrollador de software con base sólida en **Python** y **TypeScript**. Diseño sistemas con **Clean Architecture**, aplico seguridad desde el inicio y uso la IA no solo como producto final, sino como herramienta en cada fase del desarrollo — desde el diseño hasta el despliegue.
-
-Mi enfoque: construir software que funcione, escale y se mantenga.
-
-<br>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/%3E-ACTUALMENTE-7B2FBE?style=for-the-badge&labelColor=0D1117" />
-</p>
-
-<p align="center">
-  Construyendo una <b>plataforma SaaS escalable</b> para soluciones web personalizadas,<br>
-  incluyendo ecommerce, landing pages y software empresarial.
+  <a href="https://andygomezdev.vercel.app">Portfolio</a> |
+  <a href="https://www.linkedin.com/in/andr%C3%A9s-p-g%C3%B3mez/">LinkedIn</a> |
+  <a href="https://jadixtech.com/">JadixTech</a> |
+  <a href="mailto:andygomez.dev@gmail.com">Correo</a>
 </p>
 
 ---
 
-<!-- Separador de sección -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=1&section=header" />
+## Sobre mí
+
+Automatizo procesos y construyo webs, también en 3D, para pequeños negocios y profesionales. Me gusta entender qué necesita un negocio antes de pensar en la tecnología.
+
+Trabajo con TypeScript de la web a la API y conecto herramientas con n8n para que los procesos funcionen solos. Ahora mismo estoy construyendo el panel de gestión de clientes de **JadixTech**, sobre su propia API.
+
+Mis proyectos están en mi [portfolio](https://andygomezdev.vercel.app).
+
+<h2 align="center">🛠️ Stack</h2>
+
+<h3 align="center">💻 Desarrollo web</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%3E-ESPECIALIZACIÓN_EN_IA-7B2FBE?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,astro,react,tailwind,threejs,nodejs,postgres&theme=dark&perline=10" alt="TypeScript, JavaScript, HTML, CSS, Astro, React, Tailwind CSS, Three.js, Node.js, PostgreSQL">
 </p>
 
 <p align="center">
-
-![Integración LLM APIs](https://img.shields.io/badge/Integración_LLM_APIs-0D1117?style=for-the-badge&logo=openai&logoColor=00D4FF&labelColor=0D1117)
-![Automatización con IA](https://img.shields.io/badge/Automatización_con_IA-0D1117?style=for-the-badge&logo=n8n&logoColor=00D4FF&labelColor=0D1117)
-![Apps AI--Powered](https://img.shields.io/badge/Apps_AI--Powered-0D1117?style=for-the-badge&logo=openai&logoColor=7B2FBE&labelColor=0D1117)
-![AI Architecture](https://img.shields.io/badge/AI_Architecture-0D1117?style=for-the-badge&logo=diagramsdotnet&logoColor=7B2FBE&labelColor=0D1117)
-
+  <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono">
+  <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" alt="Drizzle">
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod">
+  <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form">
+  <img src="https://img.shields.io/badge/React_Three_Fiber-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="React Three Fiber">
 </p>
 
----
+<h3 align="center">⚙️ Automatización</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%3E-STACK_TECNOLÓGICO-7B2FBE?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
+  <img src="https://img.shields.io/badge/Webhooks-1E293B?style=for-the-badge&logo=webhooks&logoColor=white" alt="Webhooks">
+  <img src="https://img.shields.io/badge/APIs_REST-1E293B?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="APIs REST">
+  <img src="https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white" alt="Resend">
+  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
 </p>
 
-### `> Desarrollo de Software_`
+<h3 align="center">☁️ Cloud y DevOps</h3>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,ts,js,flask,fastapi,express,react,vite,postgres,mysql,sqlite&theme=dark&perline=6" />
-  </a>
-</p>
-
-### `> Arquitectura & Calidad_`
-
-<p align="center">
-
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-0D1117?style=for-the-badge&logoColor=00D4FF&color=0D1117&labelColor=0D1117)
-![REST API](https://img.shields.io/badge/REST_API-0D1117?style=for-the-badge&logo=postman&logoColor=00D4FF&labelColor=0D1117)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-0D1117?style=for-the-badge&logo=openapiinitiative&logoColor=00D4FF&labelColor=0D1117)
-![Microservicios](https://img.shields.io/badge/Microservicios-0D1117?style=for-the-badge&logoColor=00D4FF&labelColor=0D1117)
-
-![Testing](https://img.shields.io/badge/Testing-0D1117?style=for-the-badge&logoColor=7B2FBE&labelColor=0D1117)
-![Sentry](https://img.shields.io/badge/Sentry-0D1117?style=for-the-badge&logo=sentry&logoColor=7B2FBE&labelColor=0D1117)
-![OWASP Top 10](https://img.shields.io/badge/OWASP_Top_10-0D1117?style=for-the-badge&logo=owasp&logoColor=7B2FBE&labelColor=0D1117)
-
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=00D4FF&labelColor=0D1117)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-0D1117?style=for-the-badge&logo=githubactions&logoColor=00D4FF&labelColor=0D1117)
-![Cloud](https://img.shields.io/badge/Cloud-0D1117?style=for-the-badge&logo=googlecloud&logoColor=00D4FF&labelColor=0D1117)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=7B2FBE&labelColor=0D1117)
-
-</p>
-
-### `> IA como Herramienta de Desarrollo_`
-
-<p align="center">
-
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-0D1117?style=for-the-badge&logo=githubcopilot&logoColor=00D4FF&labelColor=0D1117)
-![CodeRabbit](https://img.shields.io/badge/CodeRabbit-0D1117?style=for-the-badge&logo=coderabbit&logoColor=00D4FF&labelColor=0D1117)
-![Codex CLI](https://img.shields.io/badge/Codex_CLI-0D1117?style=for-the-badge&logo=openai&logoColor=00D4FF&labelColor=0D1117)
-![Warp](https://img.shields.io/badge/Warp-0D1117?style=for-the-badge&logo=warp&logoColor=00D4FF&labelColor=0D1117)
-
-![n8n](https://img.shields.io/badge/n8n-0D1117?style=for-the-badge&logo=n8n&logoColor=7B2FBE&labelColor=0D1117)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0D1117?style=for-the-badge&logoColor=7B2FBE&labelColor=0D1117)
-![Modelos Locales](https://img.shields.io/badge/Modelos_Locales-0D1117?style=for-the-badge&logoColor=7B2FBE&labelColor=0D1117)
-
-</p>
-
-### `> Integraciones & APIs de IA_`
-
-<p align="center">
-
-![OpenAI API](https://img.shields.io/badge/OpenAI_API-0D1117?style=for-the-badge&logo=openai&logoColor=00D4FF&labelColor=0D1117)
-![LangChain](https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge&logo=langchain&logoColor=00D4FF&labelColor=0D1117)
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs-0D1117?style=for-the-badge&logo=elevenlabs&logoColor=00D4FF&labelColor=0D1117)
-![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-0D1117?style=for-the-badge&logo=vercel&logoColor=7B2FBE&labelColor=0D1117)
-![LLMOps](https://img.shields.io/badge/LLMOps-0D1117?style=for-the-badge&logoColor=7B2FBE&labelColor=0D1117)
-
-</p>
-
----
-
-<p align="center">
-  <img src="https://img.shields.io/badge/%3E-PROYECTOS_DESTACADOS-7B2FBE?style=for-the-badge&labelColor=0D1117" />
-</p>
-
-### `> AI SaaS Platform_` &nbsp; ![En desarrollo](https://img.shields.io/badge/🚧_En_desarrollo-7B2FBE?style=flat-square)
-
-> Plataforma SaaS escalable para desarrollo de software, ecommerce y landing pages.
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,react&theme=dark&perline=5" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=cloudflare,workers,docker,githubactions,git,github,pnpm,vitest&theme=dark" alt="Cloudflare, Cloudflare Workers, Docker, GitHub Actions, Git, GitHub, pnpm, Vitest">
 </p>
 
 <p align="center">
-
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-0D1117?style=flat-square&logoColor=00D4FF&labelColor=0D1117)
-![Modular](https://img.shields.io/badge/Modular-0D1117?style=flat-square&logoColor=00D4FF&labelColor=0D1117)
-![Escalable](https://img.shields.io/badge/Escalable-0D1117?style=flat-square&logoColor=00D4FF&labelColor=0D1117)
-
+  <img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" alt="Neon">
+  <img src="https://img.shields.io/badge/Turnstile-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Turnstile">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
 </p>
 
----
+<h2 align="center">🚀 Qué hago</h2>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/%3E-GITHUB_ANALYTICS-7B2FBE?style=for-the-badge&labelColor=0D1117" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img width="60%" src="https://streak-stats.demolab.com/?user=landryx-Gmz&background=0D1117&border=7B2FBE&stroke=00D4FF&ring=7B2FBE&fire=00D4FF&currStreakNum=00D4FF&sideNums=FFFFFF&currStreakLabel=00D4FF&sideLabels=7B2FBE&dates=888888" />
-</p>
+| 🌐 Desarrollo web | ⚙️ Automatización | 🔗 Integraciones |
+|---|---|---|
+| Landings y webs a medida | Flujos con n8n | APIs REST con Hono |
+| Escenas 3D con React Three Fiber | Avisos y emails automáticos | Webhooks entre herramientas |
+| Formularios con validación y anti-spam | Captación y gestión de leads | Bases de datos PostgreSQL |
+| SEO y rendimiento | Copias de seguridad y alertas | WhatsApp, CRM y hojas de cálculo |
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=landryx-Gmz&bg_color=0D1117&color=00D4FF&line=7B2FBE&point=00D4FF&area=true&area_color=7B2FBE&hide_border=true&custom_title=Contribution%20Activity" />
-
----
-
-<p align="center">
-  <img src="https://img.shields.io/badge/%3E-CONTACTO-7B2FBE?style=for-the-badge&labelColor=0D1117" />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/andy-gomez" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-andy--gomez-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D4FF&labelColor=0D1117">
-  </a>
-  <a href="mailto:andy.backend.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-andy.dev-0D1117?style=for-the-badge&logo=gmail&logoColor=7B2FBE&labelColor=0D1117">
-  </a>
-</p>
-
-<!-- Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:7B2FBE,100:0D1117&height=120&section=footer" />
+</div>
