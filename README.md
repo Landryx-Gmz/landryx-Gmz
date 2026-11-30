@@ -72,9 +72,3 @@ Mis proyectos están en mi [portfolio](https://andygomezdev.vercel.app).
 | SEO y rendimiento | Copias de seguridad y alertas | WhatsApp, CRM y hojas de cálculo |
 
 </div>
-
-<h2 align="center">📈 Actividad</h2>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=Landryx-Gmz&background=0A0E17&border=1E293B&stroke=1E293B&ring=2563EB&fire=22D3EE&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B&locale=es" alt="Racha de contribuciones en GitHub">
-</p>
