@@ -33,7 +33,6 @@ Mis proyectos están en mi [portfolio](https://andygomezdev.vercel.app).
   <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" alt="Drizzle">
   <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod">
   <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form">
-  <img src="https://img.shields.io/badge/React_Three_Fiber-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="React Three Fiber">
 </p>
 
 <h3 align="center">⚙️ Automatización</h3>
@@ -49,12 +48,10 @@ Mis proyectos están en mi [portfolio](https://andygomezdev.vercel.app).
 <h3 align="center">☁️ Cloud y DevOps</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cloudflare,workers,docker,githubactions,git,github,pnpm,vitest&theme=dark" alt="Cloudflare, Cloudflare Workers, Docker, GitHub Actions, Git, GitHub, pnpm, Vitest">
+  <img src="https://skillicons.dev/icons?i=cloudflare,docker,git,github,vitest&theme=dark" alt="Cloudflare, Docker, Git, GitHub, Vitest">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" alt="Neon">
-  <img src="https://img.shields.io/badge/Turnstile-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Turnstile">
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright">
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
 </p>
