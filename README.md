@@ -23,7 +23,7 @@ Mis proyectos están en mi [portfolio](https://andygomezdev.vercel.app).
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="titulo-stack-dark.svg">
-    <img src="titulo-stack-light.svg" alt="Stack" width="100%">
+    <img src="titulo-stack-light.svg" alt="Stack" width="480">
   </picture>
 </p>
 
@@ -73,7 +73,7 @@ Mis proyectos están en mi [portfolio](https://andygomezdev.vercel.app).
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="titulo-que-hago-dark.svg">
-    <img src="titulo-que-hago-light.svg" alt="Qué hago" width="100%">
+    <img src="titulo-que-hago-light.svg" alt="Qué hago" width="480">
   </picture>
 </p>
 

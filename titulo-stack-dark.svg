@@ -4,6 +4,15 @@
   <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#22D3EE"/>
   </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0" spreadMethod="pad">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85"/>
+    <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;1 0" keyTimes="0;.5;1" dur="3.5s" repeatCount="indefinite"/>
+  </linearGradient>
+  <filter id="glow" x="-50%" y="-300%" width="200%" height="700%">
+    <feGaussianBlur stdDeviation="5"/>
+  </filter>
   <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#3B82F6" stop-opacity=".45"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
   </linearGradient>
@@ -11,5 +20,7 @@
 <rect x="0" y="140" width="900" height="1" fill="url(#fade)"/>
 <text x="450.0" y="36" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="500" letter-spacing="1" fill="#67E8F9">// tecnologías</text>
 <text x="450.0" y="96" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.5" fill="#F8FAFC">Stack</text>
+<rect x="402.0" y="113" width="96" height="6" rx="3" fill="url(#brand)" opacity=".7" filter="url(#glow)"/>
 <rect x="402.0" y="114" width="96" height="4" rx="2" fill="url(#brand)"/>
+<rect x="402.0" y="114" width="96" height="4" rx="2" fill="url(#shine)"/>
 </svg>
